@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="proj.docTitle">Projects | Yoena Rindu Perdana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="index.html">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
+        <span data-i18n="common.home">Home</span>
+      </a>
+      <div class="topbar-right">
+        <nav class="tabs" aria-label="Pages">
+          <a href="projects.html" class="active" aria-current="page" data-i18n="common.projects">Projects</a>
+          <a href="experience.html" data-i18n="common.experience">Experience</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang.label">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <header>
+        <h1 class="page-title" data-i18n="proj.title">Recent works</h1>
+        <p class="page-sub" data-i18n="proj.sub">Systems I built and run in production at CV. Kiosk Artha Semesta. Screenshots use anonymized data.</p>
+      </header>
+
+      <!-- How I work -->
+      <section>
+        <h2 class="section-title" style="margin-top: 0;" data-i18n="proj.how">How I work</h2>
+        <div class="steps">
+          <div class="card step">
+            <div class="num">01</div>
+            <h3>Understand</h3>
+            <p data-i18n="proj.step1.text">Talk with the people who will use it and map their workflow and pain points.</p>
+          </div>
+          <div class="card step">
+            <div class="num">02</div>
+            <h3>Plan</h3>
+            <p data-i18n="proj.step2.text">Write the SRS, design the database schema, and sketch the system flow.</p>
+          </div>
+          <div class="card step">
+            <div class="num">03</div>
+            <h3>Build &amp; ship</h3>
+            <p data-i18n="proj.step3.text">Develop in sprints with version control, and test before every release.</p>
+          </div>
+          <div class="card step">
+            <div class="num">04</div>
+            <h3>Maintain</h3>
+            <p data-i18n="proj.step4.text">Monitor errors, fix bugs, and keep the documentation up to date.</p>
+          </div>
+        </div>
+      </section>
+
+      <h2 class="section-title" data-i18n="proj.cases">Case studies</h2>
+
+      <!-- Fulfillment -->
+      <article class="card case" id="fulfillment">
+        <p class="kicker">Fulfillment · Warehouse</p>
+        <h3>Fulfillment &amp; Warehouse Management System</h3>
+        <div class="case-stats">
+          <div><div class="big" data-i18n="proj.ful.stat1.big">12,000+</div><div class="small" data-i18n="proj.ful.stat1.small">orders a month</div></div>
+          <div><div class="big">6</div><div class="small" data-i18n="proj.ful.stat2.small">sales channels</div></div>
+          <div><div class="big">99%</div><div class="small" data-i18n="proj.ful.stat3.small">stock accuracy</div></div>
+        </div>
+        <p class="case-intro" data-i18n="proj.ful.intro">Brands store their products in our warehouse and sell on many marketplaces at once. Orders, stock and billing used to be tracked in separate places, and that caused three main problems.</p>
+        <div class="pairs">
+          <div class="pair-head" aria-hidden="true">
+            <h4 data-i18n="proj.h.problem">Problem</h4>
+            <h4 data-i18n="proj.h.built">What I built</h4>
+            <h4 data-i18n="proj.h.impact">Impact</h4>
+          </div>
+          <div class="pair">
+            <div class="prob">
+              <span class="lbl" data-i18n="proj.h.problem">Problem</span>
+              <h5><span class="num">01</span> <span data-i18n="proj.ful.p1.title">Wrong items shipped</span></h5>
+              <p data-i18n="proj.ful.p1.text">With orders coming in from many channels, it was easy to pick or pack the wrong item.</p>
+            </div>
+            <div>
+              <span class="lbl" data-i18n="proj.h.built">What I built</span>
+              <p data-i18n="proj.ful.p1.built">Every item is scanned during picking and packing and matched against the order. If it doesn't match, the system flags it right away.</p>
+            </div>
+            <div class="res">
+              <span class="lbl" data-i18n="proj.h.impact">Impact</span>
+              <p data-i18n="proj.ful.p1.result">Wrong items are caught inside the warehouse, before they ever reach the customer.</p>
+            </div>
+          </div>
+          <div class="pair">
+            <div class="prob">
+              <span class="lbl" data-i18n="proj.h.problem">Problem</span>
+              <h5><span class="num">02</span> <span data-i18n="proj.ful.p2.title">Stock out of sync</span></h5>
+              <p data-i18n="proj.ful.p2.text">Stock lived apart from the orders, so it was easy to lose track of what was actually on the shelf.</p>
+            </div>
+            <div>
+              <span class="lbl" data-i18n="proj.h.built">What I built</span>
+              <p data-i18n="proj.ful.p2.built">Orders from 6 sales channels flow into one dashboard. Every stock movement, from inbound and outbound to returns, is logged automatically, backed by daily cycle counts and a monthly stock audit.</p>
+            </div>
+            <div class="res">
+              <span class="lbl" data-i18n="proj.h.impact">Impact</span>
+              <p data-i18n="proj.ful.p2.result">99% stock accuracy, and every unit can be traced through its movement history.</p>
+            </div>
+          </div>
+          <div class="pair">
+            <div class="prob">
+              <span class="lbl" data-i18n="proj.h.problem">Problem</span>
+              <h5><span class="num">03</span> <span data-i18n="proj.ful.p3.title">Billing tracked separately</span></h5>
+              <p data-i18n="proj.ful.p3.text">Storage and order fees were recorded apart from the actual warehouse activity, so billing sellers took extra work.</p>
+            </div>
+            <div>
+              <span class="lbl" data-i18n="proj.h.built">What I built</span>
+              <p data-i18n="proj.ful.p3.built">Sellers top up a coin balance through Xendit. Storage and per order fees are recorded against that balance automatically, with a full transaction history.</p>
+            </div>
+            <div class="res">
+              <span class="lbl" data-i18n="proj.h.impact">Impact</span>
+              <p data-i18n="proj.ful.p3.result">Billing always follows real activity with no manual calculation, and sellers can check their balance and usage anytime.</p>
+            </div>
+          </div>
+        </div>
+        <p class="case-summary" data-i18n="proj.ful.summary">In the end, sellers only need to monitor their stock, orders and balance from one dashboard. Receiving, storage, picking, packing and shipping are all handled by our warehouse team.</p>
+        <div class="field case-role">
+          <h4 data-i18n="proj.h.role">My role</h4>
+          <p data-i18n="proj.fulfillment.role">Designed the system flow and database, built the platform end to end (seller panel, admin panel, warehouse scanning, coin billing), and maintain it in production.</p>
+        </div>
+        <div class="stack">
+          <span class="pill">Laravel</span>
+          <span class="pill">MySQL</span>
+          <span class="pill">Tailwind CSS</span>
+          <span class="pill">Alpine.js</span>
+          <span class="pill">Payment Gateway (Xendit)</span>
+          <span class="pill">Shipping Rate API</span>
+          <span class="pill">CSV/Excel Import</span>
+        </div>
+        <div class="slider">
+          <div class="slides">
+            <div class="shot">
+              <div class="browser">
+                <div class="browser-bar"><i></i><i></i><i></i><span></span></div>
+                <img src="assets/fulfillment-dashboard.png" alt="Order dashboard combining all marketplaces" data-i18n-alt="alt.fulDash">
+              </div>
+            </div>
+            <div class="shot">
+              <div class="browser">
+                <div class="browser-bar"><i></i><i></i><i></i><span></span></div>
+                <img src="assets/fulfillment-stock.png" alt="Stock and inventory tracking" data-i18n-alt="alt.fulStock">
+              </div>
+            </div>
+            <div class="shot">
+              <div class="doc">
+                <div class="doc-bar">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"></path><path d="M14 3v5h5M9 13h6M9 17h4"></path></svg>
+                  Documentation · Order &amp; stock flow
+                </div>
+                <img src="assets/fulfillment-flow.png" alt="Order and stock flow diagram" data-i18n-alt="alt.fulFlow">
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- HRIS -->
+      <article class="card case" id="hris">
+        <p class="kicker">Internal · HR</p>
+        <h3>Human Resource Information System (HRIS)</h3>
+        <div class="case-grid">
+          <div class="field">
+            <h4 data-i18n="proj.h.problem">Problem</h4>
+            <p data-i18n="proj.hris.problem">HR data, attendance, leave and payroll were managed in separate tools, and a lot of the work, like approvals and monthly payroll prep, was done by hand.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.built">What I built</h4>
+            <p data-i18n="proj.hris.built">A web platform for HR that covers the employee lifecycle, from recruitment and onboarding to attendance, leave and payroll. Employees can clock in and out from their phone, submit requests and view their payslips. HR works from its own panel to manage employees, schedules, approvals and reports. The platform supports multiple companies, each with its own data, roles and settings.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.role">My role</h4>
+            <p data-i18n="proj.hris.role">Wrote the SRS, designed the database schema across modules, and built the platform end to end (HR panel, employee area, platform admin). I also handled the data migration from the previous system and maintain it in production.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.impact">Impact</h4>
+            <p data-i18n="proj.hris.impact">HR work now runs in one system. Attendance, leave requests and approvals are recorded automatically, payroll is prepared from data already in the system, and every request goes through clear approval steps.</p>
+          </div>
+        </div>
+        <div class="stack">
+          <span class="pill">Laravel</span>
+          <span class="pill">MySQL</span>
+          <span class="pill">Tailwind CSS</span>
+          <span class="pill">Vite</span>
+          <span class="pill">Two-Factor Authentication (TOTP)</span>
+          <span class="pill">Geolocation (GPS + OpenStreetMap)</span>
+          <span class="pill">Excel/CSV Export</span>
+          <span class="pill">Scheduled Jobs &amp; Queues</span>
+        </div>
+        <div class="slider">
+          <div class="slides">
+            <div class="shot">
+              <div class="browser">
+                <div class="browser-bar"><i></i><i></i><i></i><span></span></div>
+                <img src="assets/hris-dashboard.png" alt="HRIS dashboard" data-i18n-alt="alt.hrisDash">
+              </div>
+            </div>
+            <div class="shot mobile">
+              <div class="phone"><img src="assets/hris-mobile.jpeg" alt="HRIS on mobile" data-i18n-alt="alt.hrisMobile"></div>
+            </div>
+            <div class="shot">
+              <div class="doc">
+                <div class="doc-bar">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"></path><path d="M14 3v5h5M9 13h6M9 17h4"></path></svg>
+                  Documentation · Module map
+                </div>
+                <img src="assets/hris-modules.png" alt="HRIS module map" data-i18n-alt="alt.hrisModules">
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- WooCommerce -->
+      <article class="card case" id="woocommerce">
+        <p class="kicker">E-commerce</p>
+        <h3>Custom WooCommerce Store</h3>
+        <div class="case-grid">
+          <div class="field">
+            <h4 data-i18n="proj.h.problem">Problem</h4>
+            <p data-i18n="proj.woocommerce.problem">The brand only sold through marketplaces. It had no store of its own where it could run its own promos and share product information with customers.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.built">What I built</h4>
+            <p data-i18n="proj.woocommerce.built">The brand's own online store on WordPress and WooCommerce. Customers can browse products, pay online through a payment gateway, and see shipping costs calculated at checkout. The store also has a flash sale section with promo banners and an article section for product education.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.role">My role</h4>
+            <p data-i18n="proj.woocommerce.role">Coded the whole storefront myself on a child theme, from layout and product pages to checkout, so the design is fully custom and not taken from a template. I also set up the payment and shipping integrations and update the promo banners for each sale event.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.impact">Impact</h4>
+            <p data-i18n="proj.woocommerce.impact">The brand now has its own sales channel next to the marketplaces. Payment and shipping costs are handled automatically at checkout, and promos can go live on the website for every sale event.</p>
+          </div>
+        </div>
+        <div class="stack">
+          <span class="pill">WordPress</span>
+          <span class="pill">WooCommerce</span>
+          <span class="pill">PHP</span>
+          <span class="pill">CSS</span>
+          <span class="pill">Payment Gateway</span>
+          <span class="pill">Shipping Rate API</span>
+        </div>
+        <div class="slider">
+          <div class="slides">
+            <div class="shot mobile">
+              <div class="phone"><img src="assets/kimiamart-mobile.png" alt="Storefront on mobile" data-i18n-alt="alt.storeMobile"></div>
+            </div>
+            <div class="shot">
+              <div class="browser">
+                <div class="browser-bar"><i></i><i></i><i></i><span></span></div>
+                <img src="assets/kimiamart-desktop.png" alt="Storefront homepage" data-i18n-alt="alt.storeHome">
+              </div>
+            </div>
+            <div class="shot">
+              <div class="browser">
+                <div class="browser-bar"><i></i><i></i><i></i><span></span></div>
+                <img src="assets/kimiamart-desktop-1.png" alt="Storefront homepage" data-i18n-alt="alt.storeHome">
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Shopify -->
+      <article class="card case" id="shopify">
+        <p class="kicker">E-commerce</p>
+        <h3>Shopify Store with 10+ Brands</h3>
+        <div class="case-grid">
+          <div class="field">
+            <h4 data-i18n="proj.h.problem">Problem</h4>
+            <p data-i18n="proj.shopify.problem">The store sells products from many client brands in one place, but it looked plain and was rarely updated. Each brand was displayed in its own way and there were no promos running, so it did not feel like the bigger stores that carry many brands, where customers usually shop.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.built">What I built</h4>
+            <p data-i18n="proj.shopify.built">One Shopify store where more than 10 client brands sell their products. Every brand has its own page built from the same template, so all brands look consistent. The theme has custom sections that can be arranged from the theme editor, plus promo banners and landing pages for campaigns and sale events.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.role">My role</h4>
+            <p data-i18n="proj.shopify.role">Set up the store, customized the theme in Liquid, built the brand page template, custom sections and promo landing pages, set up the Shopify apps the store needs, and handled SEO. I also maintain the store, from updating banners, products and promos to fixing bugs.</p>
+          </div>
+          <div class="field">
+            <h4 data-i18n="proj.h.impact">Impact</h4>
+            <p data-i18n="proj.shopify.impact">The store now looks clean and consistent across every brand and works well on mobile. New brands can be added quickly with the same page template, and the store runs promos and campaigns regularly instead of staying the same.</p>
+          </div>
+        </div>
+        <div class="stack">
+          <span class="pill">Shopify</span>
+          <span class="pill">Liquid</span>
+          <span class="pill">JSON</span>
+          <span class="pill">CSS</span>
+          <span class="pill">Shopify Apps</span>
+          <span class="pill">SEO</span>
+        </div>
+        <div class="slider">
+          <div class="slides">
+            <div class="shot">
+              <div class="browser">
+                <div class="browser-bar"><i></i><i></i><i></i><span></span></div>
+                <img src="assets/sak-desktop.png" alt="Brand storefront" data-i18n-alt="alt.sakDesktop">
+              </div>
+            </div>
+            <div class="shot mobile">
+              <div class="phone"><img src="assets/sak-mobile.png" alt="Storefront on mobile" data-i18n-alt="alt.storeMobile"></div>
+            </div>
+            <div class="shot mobile">
+              <div class="phone"><img src="assets/sak-mobile-1.png" alt="Storefront on mobile" data-i18n-alt="alt.storeMobile"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <section class="card collab" style="margin-top: 40px;">
+        <h2 data-i18n="proj.collab.title">Want the details?</h2>
+        <p data-i18n="proj.collab.text">Happy to walk through any of these systems in a call.</p>
+        <a class="btn solid" href="mailto:yoenarindupdn@gmail.com" data-i18n="common.sendMessage">Send a message</a>
+      </section>
+    </div>
+
+    <p class="foot">© 2026 Yoena Rindu Perdana</p>
+  </main>
+  <script src="lang.js"></script>
+  <script>
+    document.querySelectorAll('.shot img').forEach((img) => {
+      const showPlaceholder = () => {
+        const ph = document.createElement('div');
+        ph.className = 'ph';
+        ph.append(img.alt, document.createElement('br'), `(${img.getAttribute('src')})`);
+        img.replaceWith(ph);
+      };
+      if (img.complete && img.naturalWidth === 0) showPlaceholder();
+      else img.addEventListener('error', showPlaceholder);
+    });
+
+    const lightbox = document.createElement('div');
+    lightbox.className = 'lightbox';
+    lightbox.hidden = true;
+    lightbox.innerHTML = '<img alt=""><button type="button" class="lightbox-close" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>';
+    document.body.append(lightbox);
+    const lightboxImg = lightbox.querySelector('img');
+    const openLightbox = (img) => {
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+    };
+    const closeLightbox = () => {
+      lightbox.hidden = true;
+      lightboxImg.removeAttribute('src');
+      document.body.style.overflow = '';
+    };
+    lightbox.addEventListener('click', closeLightbox);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightbox.hidden) closeLightbox();
+    });
+
+    document.querySelectorAll('.slider').forEach((slider) => {
+      const track = slider.querySelector('.slides');
+      const slides = [...track.children];
+
+      let moved = false, downShot = null;
+      track.addEventListener('click', (e) => {
+        const shot = downShot || e.target.closest('.shot');
+        downShot = null;
+        if (moved) return;
+        const img = shot && shot.querySelector('img');
+        if (img) openLightbox(img);
+      });
+
+      if (slides.length < 2) return;
+
+      const icon = (d) => `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"></path></svg>`;
+      const prev = document.createElement('button');
+      const next = document.createElement('button');
+      prev.type = next.type = 'button';
+      prev.className = 'nav prev';
+      next.className = 'nav next';
+      prev.setAttribute('aria-label', 'Previous image');
+      next.setAttribute('aria-label', 'Next image');
+      prev.innerHTML = icon('M15 18l-6-6 6-6');
+      next.innerHTML = icon('M9 18l6-6-6-6');
+      slider.append(prev, next);
+
+      const dots = document.createElement('div');
+      dots.className = 'dots';
+      slides.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', `Show image ${i + 1}`);
+        dot.addEventListener('click', () => go(i));
+        dots.append(dot);
+      });
+      slider.after(dots);
+
+  
+      const maxLeft = () => track.scrollWidth - track.clientWidth;
+      const positions = () => slides.map((s) => {
+        const center = s.offsetLeft - slides[0].offsetLeft + s.offsetWidth / 2;
+        return Math.min(Math.max(center - track.clientWidth / 2, 0), maxLeft());
+      });
+      const clampIndex = (i) => Math.max(0, Math.min(i, slides.length - 1));
+      const indexAt = (left) => {
+        const p = positions();
+        return p.reduce((best, x, i) => (Math.abs(x - left) < Math.abs(p[best] - left) ? i : best), 0);
+      };
+      const go = (i) => track.scrollTo({ left: positions()[clampIndex(i)], behavior: 'smooth' });
+
+      const update = () => {
+        const i = indexAt(track.scrollLeft);
+        [...dots.children].forEach((d, n) => d.classList.toggle('active', n === i));
+        prev.disabled = track.scrollLeft <= 2;
+        next.disabled = track.scrollLeft >= maxLeft() - 2;
+      };
+
+      prev.addEventListener('click', () => go(indexAt(track.scrollLeft) - 1));
+      next.addEventListener('click', () => go(indexAt(track.scrollLeft) + 1));
+      track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+      window.addEventListener('resize', update);
+      track.querySelectorAll('img').forEach((img) => img.addEventListener('load', update));
+      update();
+
+
+      let dragging = false, startX = 0, startLeft = 0;
+      track.addEventListener('pointerdown', (e) => {
+        moved = false;
+        downShot = e.target.closest('.shot');
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        dragging = true;
+        startX = e.clientX;
+        startLeft = track.scrollLeft;
+        track.setPointerCapture(e.pointerId);
+      });
+      track.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        const dx = e.clientX - startX;
+        if (!moved && Math.abs(dx) > 5) {
+          moved = true;
+          track.classList.add('dragging');
+        }
+        if (moved) track.scrollLeft = startLeft - dx;
+      });
+      const endDrag = (e) => {
+        if (!dragging) return;
+        dragging = false;
+        if (!moved) return;
+        const dx = e.clientX - startX;
+        const from = indexAt(startLeft);
+        const to = clampIndex(dx < -40 ? from + 1 : dx > 40 ? from - 1 : from);
+        const restore = () => track.classList.remove('dragging');
+        if (Math.abs(positions()[to] - track.scrollLeft) < 1) return restore();
+        if ('onscrollend' in window) track.addEventListener('scrollend', restore, { once: true });
+        else setTimeout(restore, 500);
+        go(to);
+      };
+      track.addEventListener('pointerup', endDrag);
+      track.addEventListener('pointercancel', endDrag);
+    });
+  </script>
+</body>
+</html>
